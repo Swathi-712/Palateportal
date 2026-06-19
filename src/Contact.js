@@ -6,17 +6,17 @@ const contactInfo = [
   {
     icon: <FaMapMarkerAlt className="text-2xl text-slate-700" />,
     title: "Address",
-    details: ["Plot No 5, Inorbit Mall Rd, opposite Durgam Cheruvu, Doctor's Colony, HITEC City, Hyderabad, Telangana 500081"],
+    details: ["Road no 9, Ayyappa Society, Madhapur, Hyderabad"],
   },
   {
     icon: <FaPhone className="text-2xl text-slate-700" />,
     title: "Phone",
-    details: ["+91 8142799339"],
+    details: ["+91 9392559491"],
   },
   {
     icon: <FaEnvelope className="text-2xl text-slate-700" />,
     title: "Email",
-    details: ["info@palatenetworks.in"],
+    details: ["Palate@networks.in"],
   },
   {
     icon: <FaClock className="text-2xl text-slate-700" />,
